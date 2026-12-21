@@ -3,8 +3,8 @@
 #   brew install restartv1/tap/defaultify
 # scripts/publish.sh fills in version and sha256 and pushes it to the tap for each release.
 cask "defaultify" do
-  version "1.4.0"
-  sha256 "90a491c9885b1f58de605701a61a4fc6239457ce778452f51dabf0c089be5adb"
+  version "1.4.1"
+  sha256 "b74e52d97291dc4c12007d64081b676eb8139197191709e09de99b85a728dde4"
 
   url "https://defaultify.app/downloads/mac/Defaultify-#{version}.dmg"
   name "Defaultify"
